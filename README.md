@@ -2,8 +2,6 @@
 
 Una tienda de objetos cotidianos para el hogar, con una selección de cerámica, textiles, iluminación y decoración.
 
-![Vista previa de la portada de Casa Nativa](img/vista-sitio.svg)
-
 ## Cómo recorrer el sitio
 
 Abrí el proyecto con un servidor local estático y entrá en `index.html`. El menú permite visitar la tienda, conocer el proyecto, enviar una consulta de muestra y revisar la bolsa.
